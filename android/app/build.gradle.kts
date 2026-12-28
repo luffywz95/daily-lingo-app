@@ -6,7 +6,7 @@ plugins {
 
 android {
     namespace = "com.dailylingo.daily_lingo_app"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
